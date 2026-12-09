@@ -1,0 +1,208 @@
+{
+  "f1_menu": {
+    "home_status": 200,
+    "home_title_text": "Welcome to the Wagtail Bakery!",
+    "menu_links": [
+      {
+        "text": "Breads",
+        "href": "/breads/"
+      },
+      {
+        "text": "Locations",
+        "href": "/locations/"
+      },
+      {
+        "text": "Blog",
+        "href": "/blog/"
+      },
+      {
+        "text": "Gallery",
+        "href": "/gallery/"
+      },
+      {
+        "text": "Contact Us",
+        "href": "/contact-us/"
+      },
+      {
+        "text": "About",
+        "href": "/about/"
+      }
+    ],
+    "has_mobile_menu_button": true,
+    "mobile_menu_target_id": "main-navigation"
+  },
+  "f2_blog": {
+    "index_url": "/blog/",
+    "index_status": 200,
+    "post_titles_in_order": [
+      "The Great Icelandic Baking Show",
+      "Desserts with Benefits",
+      "Bread and Circuses",
+      "The Joy of (Baking) Soda",
+      "The Greatest Thing Since Sliced Bread",
+      "Tracking Wild Yeast"
+    ],
+    "tag_links": [
+      {
+        "text": "baking",
+        "href": "/blog/tags/baking"
+      },
+      {
+        "text": "dessert",
+        "href": "/blog/tags/dessert"
+      },
+      {
+        "text": "fermentation",
+        "href": "/blog/tags/fermentation"
+      },
+      {
+        "text": "fire",
+        "href": "/blog/tags/fire"
+      },
+      {
+        "text": "grain",
+        "href": "/blog/tags/grain"
+      },
+      {
+        "text": "sandwich",
+        "href": "/blog/tags/sandwich"
+      },
+      {
+        "text": "soda",
+        "href": "/blog/tags/soda"
+      },
+      {
+        "text": "yeast",
+        "href": "/blog/tags/yeast"
+      }
+    ],
+    "sample_tag_url": "/blog/tags/baking/",
+    "sample_tag_status": 200,
+    "sample_tag_titles": [
+      "The Greatest Thing Since Sliced Bread"
+    ]
+  },
+  "f3_breads": {
+    "index_url": "/breads/",
+    "index_status": 200,
+    "bread_count": 11,
+    "samples": [
+      {
+        "url": "/breads/anadama-bread/",
+        "status": 200,
+        "title": "Anadama",
+        "origin": "United States (New England)",
+        "type": "Yeast bread"
+      },
+      {
+        "url": "/breads/anpan/",
+        "status": 200,
+        "title": "Anpan",
+        "origin": "Japan",
+        "type": "Sweet bun"
+      },
+      {
+        "url": "/breads/bagel/",
+        "status": 200,
+        "title": "Bagel",
+        "origin": "Polish/Ashkenazi Jewish",
+        "type": "Yeast bread"
+      }
+    ]
+  },
+  "f4_locations": {
+    "index_url": "/locations/",
+    "index_status": 200,
+    "location_count": 6,
+    "sample_url": "/locations/reykjavik/",
+    "hours_count": 7,
+    "hours_lines": [
+      "MON : 9 a.m.\n                                 -\n                                \n                                    6 p.m.",
+      "TUES : 9 a.m.\n                                 -\n                                \n                                    8 p.m.",
+      "WED : 6 a.m.\n                                 -\n                                \n                                    6 p.m.",
+      "THUR : 9 a.m.\n                                 -\n                                \n                                    10 p.m.",
+      "FRI : 9 a.m.\n                                 -\n                                \n                                    6 p.m.",
+      "SAT : 9 a.m.\n                                 -\n                                \n                                    1 p.m.",
+      "SUN : Closed"
+    ],
+    "open_status_monday_10am": "This location is currently open",
+    "closed_status_monday_10pm": "Sorry, this location is currently closed",
+    "tuesday_10am_original_bug_status": "Sorry, this location is currently closed"
+  },
+  "f5_search": {
+    "bread": {
+      "status": 200,
+      "count": 6,
+      "titles": [
+        "Bagel",
+        "Black bread",
+        "Bread and Circuses",
+        "The Great Icelandic Baking Show",
+        "The Joy of (Baking) Soda",
+        "The Greatest Thing Since Sliced Bread"
+      ]
+    },
+    "Reykjavik": {
+      "status": 200,
+      "count": 1,
+      "titles": [
+        "Reykjavik"
+      ]
+    },
+    "chocolate": {
+      "status": 200,
+      "count": 7,
+      "titles": [
+        "Hof",
+        "Reykjavik",
+        "Vik",
+        "Selfoss",
+        "Höfn",
+        "Akranes",
+        "Desserts with Benefits"
+      ]
+    },
+    "sourdough": {
+      "status": 200,
+      "count": 1,
+      "titles": [
+        "The Greatest Thing Since Sliced Bread"
+      ]
+    }
+  },
+  "f6_contact": {
+    "url": "/contact-us/",
+    "get_status": 200,
+    "post_status": 200,
+    "required_fields": [
+      "subject",
+      "your_name",
+      "your_email",
+      "purpose",
+      "body"
+    ],
+    "purpose_choice": "Question",
+    "thank_you_phrases": [
+      "Thanks!",
+      "We've received your message and will get back to you shortly."
+    ],
+    "thank_you_verified_in_original": true
+  },
+  "f8_data": {
+    "total_pages": 31,
+    "live_pages": 31,
+    "total_images": 37,
+    "counts_by_type": {
+      "HomePage": 1,
+      "BreadsIndexPage": 1,
+      "BreadPage": 11,
+      "LocationsIndexPage": 1,
+      "LocationPage": 6,
+      "BlogIndexPage": 1,
+      "BlogPage": 6,
+      "GalleryPage": 1,
+      "FormPage": 1,
+      "StandardPage": 1
+    }
+  }
+}
