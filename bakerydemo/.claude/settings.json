@@ -1,8 +1,13 @@
 {
   "language": "korean",
+  "model": "opusplan",
+  "plansDirectory": ".claude/plans",
+  "showClearContextOnPlanAccept": true,
   "permissions": {
     "defaultMode": "default",
     "allow": [
+      "Edit(notes/**)",
+      "Write(notes/**)",
       "Bash(git status*)",
       "PowerShell(git status*)",
       "Bash(git diff*)",
@@ -10,9 +15,35 @@
       "Bash(git log*)",
       "PowerShell(git log*)",
       "Bash(git show*)",
-      "PowerShell(git show*)",
-      "Bash(git tag --list*)",
-      "PowerShell(git tag --list*)"
+      "PowerShell(git show*)"
+    ],
+    "ask": [
+      "Bash(pip install*)",
+      "PowerShell(pip install*)",
+      "Bash(* -m pip install*)",
+      "PowerShell(* -m pip install*)",
+      "Bash(*kituv.py*)",
+      "PowerShell(*kituv.py*)",
+      "Bash(* -m venv*)",
+      "PowerShell(* -m venv*)",
+      "Bash(uv venv*)",
+      "PowerShell(uv venv*)"
+    ],
+    "deny": [
+      "Edit(notes/request.md)",
+      "Write(notes/request.md)",
+      "Edit(bakerydemodb)",
+      "Write(bakerydemodb)",
+      "Bash(git commit*)",
+      "PowerShell(git commit*)",
+      "Bash(git tag*)",
+      "PowerShell(git tag*)",
+      "Bash(git push*)",
+      "PowerShell(git push*)",
+      "Bash(git reset --hard*)",
+      "PowerShell(git reset --hard*)",
+      "Bash(git clean*)",
+      "PowerShell(git clean*)"
     ]
   }
 }
