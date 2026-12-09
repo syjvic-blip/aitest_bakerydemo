@@ -1,6 +1,7 @@
 # Local toolchain, Python installs, caches, and OS snapshot created by setup
 .tools/
 offline/
+bakerydemodb.*
 
 # Local Claude overrides
 .claude/settings.local.json

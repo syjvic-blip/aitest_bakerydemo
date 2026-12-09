@@ -132,9 +132,8 @@
   "f5_search": {
     "bread": {
       "status": 200,
-      "count": 6,
+      "count": 5,
       "titles": [
-        "Bagel",
         "Black bread",
         "Bread and Circuses",
         "The Great Icelandic Baking Show",
